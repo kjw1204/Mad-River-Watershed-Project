@@ -1,0 +1,4 @@
+effective_velocity_m_s = 0.945835
+alpha_hr_per_m = 0.000293685238733794
+maximum_cumulative_time_hr = 12.9999993962655
+Strahler order was not routed; it remains a static reach-layer attribute.
